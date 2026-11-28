@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A2K Digital Studio — Links Oficiales</title>
+<meta name="description" content="Sistemas y apps para negocios venezolanos. Bodega Pro, tienda y contacto directo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #06080c;
+    --card: #0d1117;
+    --neon: #00ff88;
+    --blue: #4da3ff;
+    --violet: #a78bfa;
+    --text: #eef4f0;
+    --muted: #7d8a83;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+    background:
+      radial-gradient(ellipse 90% 50% at 50% -10%, rgba(0,255,136,0.10), transparent),
+      radial-gradient(ellipse 70% 50% at 100% 100%, rgba(167,139,250,0.08), transparent),
+      radial-gradient(ellipse 60% 40% at 0% 80%, rgba(77,163,255,0.07), transparent),
+      var(--bg);
+    display: flex; flex-direction: column; align-items: center;
+    padding: 48px 18px 60px;
+  }
+  .avatar {
+    width: 96px; height: 96px; border-radius: 50%;
+    background: linear-gradient(135deg, rgba(0,255,136,0.18), rgba(77,163,255,0.14));
+    border: 2px solid rgba(0,255,136,0.5);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Syne', sans-serif; font-weight: 800; font-size: 30px; color: var(--neon);
+    box-shadow: 0 0 42px rgba(0,255,136,0.22);
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-family: 'Syne', sans-serif; font-size: 27px; font-weight: 800;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .check {
+    width: 22px; height: 22px; border-radius: 50%;
+    background: var(--neon); color: #06110b;
+    font-size: 13px; font-weight: 800;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .tag { color: var(--muted); font-size: 14.5px; margin: 8px 0 36px; text-align: center; line-height: 1.5; }
+  .tag b { color: var(--neon); font-weight: 600; }
+  .wrap { width: 100%; max-width: 480px; display: flex; flex-direction: column; gap: 14px; }
+
+  .link-card {
+    display: flex; align-items: center; gap: 16px;
+    background: var(--card);
+    border: 1px solid rgba(255,255,255,0.09);
+    border-radius: 18px;
+    padding: 18px 20px;
+    text-decoration: none; color: var(--text);
+    transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+  }
+  .link-card:hover { transform: translateY(-3px) scale(1.01); }
+  .link-card .ico {
+    width: 50px; height: 50px; border-radius: 13px; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center; font-size: 25px;
+  }
+  .link-card .txt { flex: 1; min-width: 0; }
+  .link-card .t1 { font-weight: 700; font-size: 16px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .link-card .t2 { color: var(--muted); font-size: 12.5px; margin-top: 3px; line-height: 1.4; }
+  .link-card .arrow { color: var(--muted); font-size: 20px; transition: transform .18s ease; }
+  .link-card:hover .arrow { transform: translateX(4px); color: var(--text); }
+  .badge {
+    font-size: 10px; font-weight: 700; letter-spacing: .5px;
+    padding: 3px 9px; border-radius: 20px; text-transform: uppercase;
+  }
+
+  .wa { border-color: rgba(0,255,136,0.45); background: linear-gradient(135deg, rgba(0,255,136,0.10), rgba(0,255,136,0.03)); animation: pulse 2.6s ease-in-out infinite; }
+  .wa:hover { box-shadow: 0 12px 40px rgba(0,255,136,0.22); border-color: var(--neon); }
+  .wa .ico { background: rgba(0,255,136,0.16); }
+  .wa .badge { background: var(--neon); color: #06110b; }
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(0,255,136,0.28); }
+    50% { box-shadow: 0 0 0 12px rgba(0,255,136,0); }
+  }
+
+  .bodega:hover { border-color: rgba(77,163,255,0.55); box-shadow: 0 12px 36px rgba(77,163,255,0.14); }
+  .bodega .ico { background: rgba(77,163,255,0.14); }
+  .bodega .badge { background: rgba(77,163,255,0.18); color: var(--blue); border: 1px solid rgba(77,163,255,0.4); }
+
+  .tienda:hover { border-color: rgba(167,139,250,0.55); box-shadow: 0 12px 36px rgba(167,139,250,0.14); }
+  .tienda .ico { background: rgba(167,139,250,0.14); }
+  .tienda .badge { background: rgba(167,139,250,0.16); color: var(--violet); border: 1px solid rgba(167,139,250,0.4); }
+
+  .custom:hover { border-color: rgba(255,255,255,0.3); }
+  .custom .ico { background: rgba(255,255,255,0.07); }
+
+  .foot { margin-top: 44px; text-align: center; color: var(--muted); font-size: 12px; line-height: 1.8; }
+  .foot a { color: var(--neon); text-decoration: none; }
+</style>
+</head>
+<body>
+  <div class="avatar">A2K</div>
+  <h1>A2K Digital Studio <span class="check">✓</span></h1>
+  <p class="tag">Sistemas y apps para negocios venezolanos 🇻🇪<br><b>Facturación SENIAT · Punto de venta · Tienda online</b></p>
+
+  <div class="wrap">
+    <a class="link-card wa" href="https://wa.me/584164117331?text=Hola%20A2K!%20Vengo%20de%20TikTok%20y%20quiero%20mi%20demo%20de%20Bodega%20Pro" target="_blank" rel="noopener">
+      <div class="ico">💬</div>
+      <div class="txt">
+        <div class="t1">Escríbenos por WhatsApp <span class="badge">Respuesta rápida</span></div>
+        <div class="t2">Demo gratis de Bodega Pro · Cotizaciones · Soporte</div>
+      </div>
+      <div class="arrow">›</div>
+    </a>
+
+    <a class="link-card bodega" href="https://tiendadigitalaipro.github.io/bodega-pro-v9/" target="_blank" rel="noopener">
+      <div class="ico">🧾</div>
+      <div class="txt">
+        <div class="t1">Bodega Pro <span class="badge">Demo gratis</span></div>
+        <div class="t2">Punto de venta + Libro Fiscal SENIAT automático: IVA, IGTF y balance cuadrado solo</div>
+      </div>
+      <div class="arrow">›</div>
+    </a>
+
+    <a class="link-card tienda" href="https://tiendadigitalaipro.github.io/a2k-digital-studio/tienda.html" target="_blank" rel="noopener">
+      <div class="ico">🛍️</div>
+      <div class="txt">
+        <div class="t1">Tienda A2K Store <span class="badge">ZYNC Electronics</span></div>
+        <div class="t2">Tecnología premium en Venezuela — equipos originales con garantía</div>
+      </div>
+      <div class="arrow">›</div>
+    </a>
+
+    <a class="link-card custom" href="https://wa.me/584164117331?text=Hola%20A2K!%20Quiero%20un%20sistema%20a%20medida%20para%20mi%20negocio" target="_blank" rel="noopener">
+      <div class="ico">⚙️</div>
+      <div class="txt">
+        <div class="t1">¿Necesitas un sistema a medida?</div>
+        <div class="t2">Apps, bots y automatización para tu negocio — cuéntanos tu idea</div>
+      </div>
+      <div class="arrow">›</div>
+    </a>
+  </div>
+
+  <p class="foot">
+    📲 +58 416 411 7331 · ✉️ a2kdigitalstudio2025@gmail.com<br>
+    © 2026 <a href="https://tiendadigitalaipro.github.io/a2k-digital-studio/">A2K Digital Studio</a>
+  </p>
+</body>
+</html>
